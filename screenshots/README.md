@@ -17,3 +17,24 @@
 
 ### 6. Task Management
 <img width="958" height="473" alt="Screenshot 2026-12-13 195233" src="https://github.com/user-attachments/assets/d89aa19e-d02c-4e6c-a187-b5be16d18db8" />
+
+
+## System Architecture
+
+ClientFlow follows a three-layer architecture:
+
+1. **Frontend:** React.js and Vite provide the user interface for managing clients, projects, and tasks.
+2. **Backend:** FastAPI handles REST API requests, authentication, business logic, and MCP requests.
+3. **Database:** MongoDB Atlas stores user accounts, clients, projects, and tasks.
+
+### MCP Integration
+
+ClientFlow integrates an MCP server using the official Python MCP SDK and Streamable HTTP transport.
+
+External AI clients such as Claude can connect to the MCP endpoint using authenticated Bearer tokens and interact with workspace data through 16 MCP tools.
+
+### Application Flow
+
+React Frontend → FastAPI Backend → MongoDB Atlas
+
+External MCP Client → MCP Server → Shared Business Logic → MongoDB Atlas
