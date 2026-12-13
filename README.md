@@ -14,7 +14,20 @@ ClientFlow is a client, project, and task management platform for freelancers, c
 - **Database:** MongoDB / MongoDB Atlas
 - **Hosting:** Vercel (Frontend), Render (Backend + MCP), GitHub (VCS)
 
----
+
+## Key Features
+
+- User registration and secure JWT-based authentication.
+- Dashboard with client, project, and task summaries.
+- Client management with create, read, update, and delete operations.
+- Project management with client associations.
+- Task management with status and priority tracking.
+- MongoDB database integration with user-level data isolation.
+- MCP integration using Streamable HTTP.
+- 16 MCP tools for managing workspace data.
+- Secure MCP authentication using bearer tokens.
+- Responsive React frontend.
+  
 
 ## Local Development
 
