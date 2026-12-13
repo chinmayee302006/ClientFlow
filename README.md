@@ -4,7 +4,14 @@ ClientFlow is a client, project, and task management platform for freelancers, c
 
 > **Zero-AI-Key Architecture:** ClientFlow contains **no** AI models, AI SDKs, or external AI API keys. Claude runs externally and communicates with ClientFlow exclusively through the authenticated MCP server.
 
----
+
+## Project Overview
+
+ClientFlow is a full-stack SaaS platform designed to simplify client, project, and task management. It combines a React-based web application with a FastAPI backend and MongoDB database.
+
+Its key highlight is an integrated MCP server that allows external AI clients to securely interact with workspace data through 16 available tools.
+
+The platform supports secure authentication, CRUD operations, user-level data isolation, and cloud deployment.
 
 ## Tech Stack
 
