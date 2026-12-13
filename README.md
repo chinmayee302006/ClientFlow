@@ -60,3 +60,9 @@ npm run dev
 
 - **Production Deployment Guide:** [DEPLOYMENT.md](DEPLOYMENT.md)
 - **MCP Server Reference & Remote Connector Guide:** [backend/docs/MCP_SERVER.md](backend/docs/MCP_SERVER.md)
+
+  ## Live Demo
+
+- Frontend: https://clientflow-frontend-fawn.vercel.app
+- Backend API: https://clientflow-backend-fc9k.onrender.com
+- MCP Endpoint: https://clientflow-backend-fc9k.onrender.com/mcp
